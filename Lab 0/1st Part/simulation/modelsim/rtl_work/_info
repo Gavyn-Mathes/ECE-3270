@@ -1,0 +1,88 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/simulation/modelsim
+Eexample
+Z1 w1694186899
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/example.vhd
+Z5 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/example.vhd
+l0
+L6
+Vca_zSg1dE>XC_e^Ie_EI90
+!s100 `iIRlb2OYJn>H=4[XD`9T0
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1694187509
+!i10b 1
+Z8 !s108 1694187509.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/example.vhd|
+Z10 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/example.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Amixed
+R2
+R3
+DEx4 work 7 example 0 22 ca_zSg1dE>XC_e^Ie_EI90
+l14
+L12
+VJ>k4ZBQ>a2a;5gaJ3M?2M1
+!s100 fo@2<l6=G9]7jWI;LS:Y<0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eexample_vhd_tst
+Z13 w1694027497
+R2
+R3
+R0
+Z14 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/simulation/modelsim/example.vht
+Z15 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/simulation/modelsim/example.vht
+l0
+L31
+VC?<[;SoMcUOiSWnhE;FE_2
+!s100 Fln>akTz8R@O^Q2BEY1]B1
+R6
+31
+Z16 !s110 1694187510
+!i10b 1
+Z17 !s108 1694187510.000000
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/simulation/modelsim/example.vht|
+Z19 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 0/1st Part/simulation/modelsim/example.vht|
+!i113 1
+R11
+R12
+Aexample_arch
+R2
+R3
+DEx4 work 15 example_vhd_tst 0 22 C?<[;SoMcUOiSWnhE;FE_2
+l46
+L33
+VdVMg@ThP=78Ta:4kmIzE]1
+!s100 :GinFdQY_PEb2SJNBoT2J3
+R6
+31
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12

@@ -1,0 +1,88 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/simulation/modelsim
+Etwoswitchmultiplexer
+Z1 w1696339112
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/TwoSwitchMultiplexer.vhd
+Z5 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/TwoSwitchMultiplexer.vhd
+l0
+L4
+VQM`[7LOED2==JYnNoMSoS0
+!s100 GoJ7GRiC=ef4dEHGGOkAe0
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1696339455
+!i10b 1
+Z8 !s108 1696339455.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/TwoSwitchMultiplexer.vhd|
+Z10 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/TwoSwitchMultiplexer.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Abehavioral
+R2
+R3
+DEx4 work 20 twoswitchmultiplexer 0 22 QM`[7LOED2==JYnNoMSoS0
+l15
+L14
+VBfOZbbHUU8k>:QYamDn?U1
+!s100 dG1<<[Q:EbCBe2iS8LoM;3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Etwoswitchmultiplexer_vhd_tst
+Z13 w1696339351
+R2
+R3
+R0
+Z14 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/simulation/modelsim/TwoSwitchMultiplexer.vht
+Z15 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/simulation/modelsim/TwoSwitchMultiplexer.vht
+l0
+L31
+V[6@bPKlzMB:NV:>G=1G251
+!s100 P3dCU:ZjYLj9Wk6eTLLEi1
+R6
+31
+Z16 !s110 1696339456
+!i10b 1
+Z17 !s108 1696339456.000000
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/simulation/modelsim/TwoSwitchMultiplexer.vht|
+Z19 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 1/2 Switch Multiplexer/simulation/modelsim/TwoSwitchMultiplexer.vht|
+!i113 1
+R11
+R12
+Atwoswitchmultiplexer_arch
+R2
+R3
+DEx4 work 28 twoswitchmultiplexer_vhd_tst 0 22 [6@bPKlzMB:NV:>G=1G251
+l48
+L33
+V]lP7QH_NZZg9`^gfoNWzi1
+!s100 Yo_6Ek_ABPR8Q6flj<HR]2
+R6
+31
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12

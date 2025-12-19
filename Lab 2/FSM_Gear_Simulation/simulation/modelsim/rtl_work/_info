@@ -1,0 +1,88 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/simulation/modelsim
+Efsmgear
+Z1 w1698328212
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/FSMGear.vhd
+Z5 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/FSMGear.vhd
+l0
+L4
+V^J7K7n<l4PcVjc2S_Y:HO2
+!s100 <TCW]7i5n:z]cFm:[E:TZ1
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1698631554
+!i10b 1
+Z8 !s108 1698631554.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/FSMGear.vhd|
+Z10 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/FSMGear.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Aimpl
+R2
+R3
+DEx4 work 7 fsmgear 0 22 ^J7K7n<l4PcVjc2S_Y:HO2
+l15
+L12
+VBn6gD_KAzj@B[j4kbGg2F0
+!s100 M?AmP7nlKTn=_oD@[aS3M0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Efsmgear_vhd_tst
+Z13 w1698631538
+R2
+R3
+R0
+Z14 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/simulation/modelsim/FSMGear.vht
+Z15 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/simulation/modelsim/FSMGear.vht
+l0
+L31
+VcJT[Q4C4[MNE9M0kEB7271
+!s100 jW[COl7cmgjfez]2VQWi<0
+R6
+31
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/simulation/modelsim/FSMGear.vht|
+Z17 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSM_Gear_Simulation/simulation/modelsim/FSMGear.vht|
+!i113 1
+R11
+R12
+Afsmgear_arch
+R2
+R3
+DEx4 work 15 fsmgear_vhd_tst 0 22 cJT[Q4C4[MNE9M0kEB7271
+l48
+L33
+VejKa2=KACPANikd9iX7Gk0
+!s100 Vb1XO>4X4h:PgzfM]fOm<3
+R6
+31
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12

@@ -1,0 +1,127 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/simulation/modelsim
+Efsmboard
+Z1 w1698425788
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMBoard.vhd
+Z5 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMBoard.vhd
+l0
+L4
+VnETFzV3:lC;aGFVAF3`053
+!s100 m3`>_hB_`EcdgjNiLZMU=1
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1698862943
+!i10b 1
+Z8 !s108 1698862943.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMBoard.vhd|
+Z10 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMBoard.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Astruct
+R2
+R3
+DEx4 work 8 fsmboard 0 22 nETFzV3:lC;aGFVAF3`053
+l21
+L12
+VhiN<@]WQB`EcI<gX:11go0
+!s100 ?H4319kTL^Mioa:kO7TfJ3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Efsmboard_vhd_tst
+Z13 w1698422695
+R2
+R3
+R0
+Z14 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/simulation/modelsim/FSMBoard.vht
+Z15 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/simulation/modelsim/FSMBoard.vht
+l0
+L31
+VX9LlJ]OcFSVEAVEmPA9^L3
+!s100 1n9SGE@FV9H2l=n]MheFY3
+R6
+31
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/simulation/modelsim/FSMBoard.vht|
+Z17 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/simulation/modelsim/FSMBoard.vht|
+!i113 1
+R11
+R12
+Afsmboard_arch
+R2
+R3
+DEx4 work 16 fsmboard_vhd_tst 0 22 X9LlJ]OcFSVEAVEmPA9^L3
+l46
+L33
+V8NBV>zEek2Zlm7L_F=<9i1
+!s100 SZ4LkUGSWYM:2E]VG1BgA2
+R6
+31
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12
+Efsmgear
+Z18 w1698424575
+R2
+R3
+R0
+Z19 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMGear.vhd
+Z20 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMGear.vhd
+l0
+L4
+V^J7K7n<l4PcVjc2S_Y:HO2
+!s100 <TCW]7i5n:z]cFm:[E:TZ1
+R6
+31
+R7
+!i10b 1
+R8
+Z21 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMGear.vhd|
+Z22 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 2/FSMGear.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R2
+R3
+DEx4 work 7 fsmgear 0 22 ^J7K7n<l4PcVjc2S_Y:HO2
+l15
+L12
+VBn6gD_KAzj@B[j4kbGg2F0
+!s100 M?AmP7nlKTn=_oD@[aS3M0
+R6
+31
+R7
+!i10b 1
+R8
+R21
+R22
+!i113 1
+R11
+R12

@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/simulation/modelsim
+Econtrolunit
+Z1 w1700271248
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/ControlUnit.vhd
+Z6 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/ControlUnit.vhd
+l0
+L5
+VC9LPI;OiG_BXkjX27m?QY3
+!s100 nkWO4`JNFKA6Z;CKBQbE^2
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1700271276
+!i10b 1
+Z9 !s108 1700271276.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/ControlUnit.vhd|
+Z11 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/ControlUnit.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Aimpl
+R2
+R3
+R4
+DEx4 work 11 controlunit 0 22 C9LPI;OiG_BXkjX27m?QY3
+l25
+L22
+V2kamh6Bdac@OPh_3JaWod2
+!s100 9N80Jz84c;BO[@4mfGPlE1
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Econtrolunit_vhd_tst
+Z14 w1700270186
+R3
+R4
+R0
+Z15 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/simulation/modelsim/ControlUnit.vht
+Z16 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/simulation/modelsim/ControlUnit.vht
+l0
+L31
+V<iLD::aPD8`4;>]AkWHh42
+!s100 GRKb3J9:KzWW:GSHKX3[63
+R7
+31
+Z17 !s110 1700271277
+!i10b 1
+R9
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/simulation/modelsim/ControlUnit.vht|
+Z19 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 3/FSM/simulation/modelsim/ControlUnit.vht|
+!i113 1
+R12
+R13
+Acontrolunit_arch
+R3
+R4
+DEx4 work 19 controlunit_vhd_tst 0 22 <iLD::aPD8`4;>]AkWHh42
+l56
+L33
+VeO4]AbV8C:c76Wa9[3AVJ0
+!s100 SzD@H@Q;Z6bzWO[Yg:2z32
+R7
+31
+R17
+!i10b 1
+R9
+R18
+R19
+!i113 1
+R12
+R13

@@ -1,0 +1,59 @@
+# Quartus generated
+db/
+incremental_db/
+output_files/
+qdb/
+qiar/
+c5_pin_model_dump.txt
+
+# Reports / logs
+*.rpt
+*.summary
+*.smsg
+*.log
+*.map.*
+*.fit.*
+*.asm.*
+*.sta.*
+
+# Programming / bitstreams (usually ignore)
+*.sof
+*.pof
+*.jic
+
+# Quartus workspace/session files
+*.qws
+*.qdf
+*.qpg
+*.qpf~ 
+*.qsf~
+*.bak
+*.tmp
+*.swp
+
+# Platform Designer generated (keep *.qsys, ignore generated outputs)
+*.qsys_edit/
+*.qsys_edit
+*.qsys_dat/
+*.qsys_dat
+*.sopcinfo
+
+# Simulation generated (keep your own TB files elsewhere if possible)
+modelsim.ini
+vsim.wlf
+transcript
+work/
+questa/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Reports
+*.pdf
+*.tex
+*.zip
+*.jpg
+*.png
+*.bib

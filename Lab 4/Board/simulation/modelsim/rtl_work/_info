@@ -1,0 +1,417 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/simulation/modelsim
+Eboard
+Z1 w1702075697
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/Board.vhd
+Z5 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/Board.vhd
+l0
+L4
+VGe_91hDjU<02D[W_KIAID1
+!s100 XYN7lXD@id5;`So=d[`9e1
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1702098759
+!i10b 1
+Z8 !s108 1702098759.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/Board.vhd|
+Z10 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/Board.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Astruct
+Z13 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z14 DEx4 work 7 fulldie 0 22 7j:IScDd=M5PZkb6JaZf[3
+R2
+R3
+DEx4 work 5 board 0 22 Ge_91hDjU<02D[W_KIAID1
+l13
+L12
+Vad`SOEbIlifc?=1]T;o[S0
+!s100 [[WLb?^0o>7oU6CeF]fZ`3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eboard_vhd_tst
+Z15 w1702098744
+R2
+R3
+R0
+Z16 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/simulation/modelsim/Board.vht
+Z17 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/simulation/modelsim/Board.vht
+l0
+L31
+VEfU9`JH]G=og4VADBUOQc1
+!s100 7IaMU9<<NXB^aQYkkQNYU0
+R6
+31
+R7
+!i10b 1
+R8
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/simulation/modelsim/Board.vht|
+Z19 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Board/simulation/modelsim/Board.vht|
+!i113 1
+R11
+R12
+Aboard_arch
+R2
+R3
+DEx4 work 13 board_vhd_tst 0 22 EfU9`JH]G=og4VADBUOQc1
+l46
+L33
+V[5>DnU7;hWlb:YM0dRI560
+!s100 dY=KhWAo=lGHOmVLCNDZ22
+R6
+31
+R7
+!i10b 1
+R8
+R18
+R19
+!i113 1
+R11
+R12
+Econtrolunit
+Z20 w1702098267
+R13
+R2
+R3
+R0
+Z21 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Control Unit/ControlUnit.vhd
+Z22 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Control Unit/ControlUnit.vhd
+l0
+L5
+V3A^_b?_i=;mS>0[7;2;dI1
+!s100 O`m;jY[FMGg?[FZ`]dk:61
+R6
+31
+R7
+!i10b 1
+Z23 !s108 1702098758.000000
+Z24 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Control Unit/ControlUnit.vhd|
+Z25 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Control Unit/ControlUnit.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R13
+R2
+R3
+Z26 DEx4 work 11 controlunit 0 22 3A^_b?_i=;mS>0[7;2;dI1
+l29
+L23
+Voe[jl1B<:=eH4=IQWc4ZI1
+!s100 1j4[PDNhTmGcf92N@h3?h2
+R6
+31
+R7
+!i10b 1
+R23
+R24
+R25
+!i113 1
+R11
+R12
+Efulldie
+Z27 w1702096134
+R13
+R2
+R3
+R0
+Z28 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/FullDie/FullDie.vhd
+Z29 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/FullDie/FullDie.vhd
+l0
+L5
+V7j:IScDd=M5PZkb6JaZf[3
+!s100 DC5Y2OFoO3j1Zogm17lJL1
+R6
+31
+R7
+!i10b 1
+R8
+Z30 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/FullDie/FullDie.vhd|
+Z31 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/FullDie/FullDie.vhd|
+!i113 1
+R11
+R12
+Astruct
+Z32 DEx4 work 18 multiplierregister 0 22 h?<gEMXU[nKIDlWW]oUhQ2
+Z33 DEx4 work 13 shiftregister 0 22 CHcYDFNLIJSj]I=SHWYm13
+Z34 DEx4 work 19 twoinputmultiplexer 0 22 <UM8k;9XQjM2^m>[Db7jR0
+Z35 DEx4 work 10 shiftadder 0 22 >EedN2W=BJh>KfCgShDRl0
+Z36 DEx4 work 23 multiplicandmultiplexer 0 22 XhQ4VgbV7b81BJ]5654:V3
+Z37 DEx4 work 20 multiplicandregister 0 22 aE6UO0m7PlC9]XBed@oc<3
+R26
+R13
+R2
+R3
+R14
+l42
+L23
+V3JK45fOaAU8GGSYF;kaoQ1
+!s100 9RZnR[C<@]BTo;ffXcj3>2
+R6
+31
+R7
+!i10b 1
+R8
+R30
+R31
+!i113 1
+R11
+R12
+Emultiplicandmultiplexer
+Z38 w1701917220
+R2
+R3
+R0
+Z39 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Multiplexer/MultiplicandMultiplexer.vhd
+Z40 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Multiplexer/MultiplicandMultiplexer.vhd
+l0
+L4
+VXhQ4VgbV7b81BJ]5654:V3
+!s100 k:?Ig]oVdk<9cd6HLzU222
+R6
+31
+Z41 !s110 1702098758
+!i10b 1
+R23
+Z42 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Multiplexer/MultiplicandMultiplexer.vhd|
+Z43 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Multiplexer/MultiplicandMultiplexer.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R2
+R3
+R36
+l17
+L16
+V=C:Zz`gZN_BE`kNNfBQeh0
+!s100 o;k3OlZWZ1d25g7V3XRoH3
+R6
+31
+R41
+!i10b 1
+R23
+R42
+R43
+!i113 1
+R11
+R12
+Emultiplicandregister
+Z44 w1702082759
+R13
+R2
+R3
+R0
+Z45 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Register/MultiplicandRegister.vhd
+Z46 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Register/MultiplicandRegister.vhd
+l0
+L5
+VaE6UO0m7PlC9]XBed@oc<3
+!s100 eo2d=koO9eiS3F<9?g4=f2
+R6
+31
+R41
+!i10b 1
+R23
+Z47 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Register/MultiplicandRegister.vhd|
+Z48 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplicand Register/MultiplicandRegister.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R13
+R2
+R3
+R37
+l20
+L17
+V?@EUIeiI7@5OGG@Y]`Vbl1
+!s100 N17d8@W1zfolH@5`g9^Pe2
+R6
+31
+R41
+!i10b 1
+R23
+R47
+R48
+!i113 1
+R11
+R12
+Emultiplierregister
+Z49 w1702098436
+R2
+R3
+R0
+Z50 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplier Register/MultiplierRegister.vhd
+Z51 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplier Register/MultiplierRegister.vhd
+l0
+L4
+Vh?<gEMXU[nKIDlWW]oUhQ2
+!s100 =U=UmQVgYUKl2MPz8h6a`0
+R6
+31
+R41
+!i10b 1
+R23
+Z52 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplier Register/MultiplierRegister.vhd|
+Z53 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Multiplier Register/MultiplierRegister.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R2
+R3
+R32
+l19
+L17
+VIfcT31]biD[AeMBQ9oO=_2
+!s100 >90F0kH>MJcA8706DD7hE0
+R6
+31
+R41
+!i10b 1
+R23
+R52
+R53
+!i113 1
+R11
+R12
+Eshiftadder
+Z54 w1702098220
+R13
+R2
+R3
+R0
+Z55 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Adder/ShiftAdder.vhd
+Z56 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Adder/ShiftAdder.vhd
+l0
+L5
+V>EedN2W=BJh>KfCgShDRl0
+!s100 o`Vf4TO4NJ<e4NmLI1Qhi3
+R6
+31
+R41
+!i10b 1
+R23
+Z57 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Adder/ShiftAdder.vhd|
+Z58 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Adder/ShiftAdder.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R13
+R2
+R3
+R35
+l18
+L16
+VDRH^6kNol2CYl`]ZL0:SI2
+!s100 bgBne<ZlmJVERk0<;M8f22
+R6
+31
+R41
+!i10b 1
+R23
+R57
+R58
+!i113 1
+R11
+R12
+Eshiftregister
+Z59 w1702098519
+R2
+R3
+R0
+Z60 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Register/ShiftRegister.vhd
+Z61 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Register/ShiftRegister.vhd
+l0
+L4
+VCHcYDFNLIJSj]I=SHWYm13
+!s100 G@e[1]lV=f_[ia_6dl?RI0
+R6
+31
+R41
+!i10b 1
+R23
+Z62 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Register/ShiftRegister.vhd|
+Z63 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Shift Register/ShiftRegister.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R2
+R3
+R33
+l22
+L20
+V2D?fKCPY;:B:ERXioWVd63
+!s100 c7oFF;jG_OMd5YFNV>@F52
+R6
+31
+R41
+!i10b 1
+R23
+R62
+R63
+!i113 1
+R11
+R12
+Etwoinputmultiplexer
+Z64 w1701980950
+R2
+R3
+R0
+Z65 8C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Two Input Multiplexer/TwoInputMultiplexer.vhd
+Z66 FC:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Two Input Multiplexer/TwoInputMultiplexer.vhd
+l0
+L4
+V<UM8k;9XQjM2^m>[Db7jR0
+!s100 mBV2BI=TbILUKAc[XRl=J2
+R6
+31
+R41
+!i10b 1
+R23
+Z67 !s90 -reportprogress|300|-93|-work|work|C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Two Input Multiplexer/TwoInputMultiplexer.vhd|
+Z68 !s107 C:/Users/ItzHo/OneDrive/Desktop/School/Fall2023/ECE 3270 - Digital Computer Design/Lab/Lab 4/Two Input Multiplexer/TwoInputMultiplexer.vhd|
+!i113 1
+R11
+R12
+Aimpl
+R2
+R3
+R34
+l14
+L13
+VkT_I8BRFh=EECz1NJmYGV3
+!s100 HQhiPP`K^jD[UYhSo=FCU0
+R6
+31
+R41
+!i10b 1
+R23
+R67
+R68
+!i113 1
+R11
+R12
